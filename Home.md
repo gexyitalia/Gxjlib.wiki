@@ -8,4 +8,5 @@ Versione: 0.1.2(ALFA)
 
 # Classi
 [config.Config](https://github.com/gexyitalia/Gxjlib/wiki/config.Config)
+
 [config.Conf](https://github.com/gexyitalia/Gxjlib/wiki/config.Conf)
