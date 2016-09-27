@@ -7,5 +7,5 @@ Attualmente il progetto è in stato ALFA, non è completo e non è ad una versio
 Versione: 0.1.2(ALFA)
 
 # Classi
-config.Config
-config.Conf
+[config.Config](https://github.com/gexyitalia/Gxjlib/wiki/config.Config)
+[config.Conf](https://github.com/gexyitalia/Gxjlib/wiki/config.Conf)
